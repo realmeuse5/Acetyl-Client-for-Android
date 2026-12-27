@@ -2,11 +2,11 @@
 
 # Acetyl Client for Android
 
-**Acetyl Client for Android** is the mobile client for the Acetyl messaging app, with real-time chat and custom mobile interface.
+**Acetyl Client for Android** is the mobile client for the Acetyl chat app, with real-time messaging and custom mobile interface.
 
 ## Downloads & Releases
 
-This repository functions as the official binary distribution hub for the Android application. 
+This repository is the official binary distribution hub for the Android application. 
 
 To download the latest installable Android package (`.apk`):
 
@@ -22,4 +22,4 @@ To download the latest installable Android package (`.apk`):
 
 ## Source Code & Distribution Notice
 
-This repository is maintained strictly as an application distribution channel and issue tracker. Source code assets are managed privately and are not published within this repository.
+This repository is maintained as an application distribution channel and issue tracker. Source code assets are managed privately and are not published within this repository.
