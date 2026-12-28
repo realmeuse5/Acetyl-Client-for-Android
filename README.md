@@ -2,24 +2,31 @@
 
 # Acetyl Client for Android
 
-**Acetyl Client for Android** is the mobile client for the Acetyl chat app, with real-time messaging and custom mobile interface.
+The Android app for Acetyl Client: real-time chat with an interface built for phones. It uses the same accounts and public chat as the web version.
 
-## Downloads & Releases
+## Features
 
-This repository is the official binary distribution hub for the Android application. 
+* Log in or sign up with email, or continue without an email
+* Live public chat
+* Direct messages: tap a username, or type `@name, your message`
+* View images and open file attachments
 
-To download the latest installable Android package (`.apk`):
+Not in the app yet: other servers, sending files, voice chat and notifications.
 
-1. Navigate to the **[Releases](https://github.com/realmeuse5/Acetyl-Client-for-Android/releases)** page.
-2. Select the latest version tag (e.g., `v1.0.0`).
-3. Download the file under the **Assets** header.
+## Download
 
-## System Requirements & Support
+1. Open the [Releases](https://github.com/realmeuse5/Acetyl-Client-for-Android/releases) page.
+2. Choose the latest version.
+3. Under **Assets**, download the `.apk` file and open it.
+4. If Android asks, allow your browser or file manager to install unknown apps.
 
-* **Operating System:** Android 7.0 (API Level 24) or higher
-* **Architecture:** ARM64 / x86_64
-* **Package Installer Permissions:** Requires enabling *Install unknown apps* for your mobile browser or file manager upon setup.
+## Requirements
 
-## Source Code & Distribution Notice
+* Android 7.0 or newer
+* A 64-bit ARM (arm64-v8a) device (mostly all modern Android phones)
 
-This repository is maintained as an application distribution channel and issue tracker. Source code assets are managed privately and are not published within this repository.
+There is no iOS version, nor will there ever be one.
+
+## About This Repository
+
+This repository is for downloads and bug reports. The source code is kept private. Found a problem? [Open an issue](https://github.com/realmeuse5/Acetyl-Client-for-Android/issues).
